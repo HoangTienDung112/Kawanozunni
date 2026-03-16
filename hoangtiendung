@@ -1,0 +1,31 @@
+  <!DOCTYPE html>
+<html>
+<head>
+<title>Đăng nhập</title>
+</head>
+
+<body>
+
+<h2 align="center">ĐĂNG NHẬP DIỄN ĐÀN</h2>
+
+<form align="center">
+
+<p>
+Tên đăng nhập:
+<input type="text" value="ngocanh">
+</p>
+
+<p>
+Mật khẩu:
+<input type="password" value="12345">
+</p>
+
+<p>
+<input type="submit" value="Đăng nhập">
+<input type="reset" value="Nhập lại">
+</p>
+
+</form>
+
+</body>
+</html>
